@@ -1,6 +1,6 @@
 ### Security
 ---
-**OauthSecurity**  
+**Oauth Security**  
 
 |oauth2|*OAuth 2.0*|
 |---|---|
