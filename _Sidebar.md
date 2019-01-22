@@ -1,4 +1,6 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+Home
+Installation
+Roadmap
+Usage
+Usage: Command line modifiers
+Usage: Init Mode
