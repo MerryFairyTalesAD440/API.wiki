@@ -1,3 +1,10 @@
+### Usage:
+##### Uploaded Maria’s json file format in blob storage at -> [access books](https://storageaccount01fw.blob.core.windows.net/container01fw/test.json)
+
+### Considerations:
+##### Currently using a public container accessible to anyone, not sure how OAuth or security measures tie-in to this, however for production use we can create a "private" container.
+
+
 ### References:
 ##### https://github.com/Azure-Samples/storage-blobs-dotnet-quickstart
 ##### https://docs.microsoft.com/en-us/rest/api/storageservices/blob-service-rest-api
