@@ -1,3 +1,6 @@
+[Security][1]
+
+
 MerryFairyTales API
 ===================
 The Merry Fairy Tales API
@@ -9,7 +12,7 @@ The Merry Fairy Tales API
 [Find more info here](https://developers.google.com/accounts/docs/OAuth2)
 ### Security
 ---
-**OauthSecurity**  
+[1]: **OauthSecurity**  
 
 |oauth2|*OAuth 2.0*|
 |---|---|
