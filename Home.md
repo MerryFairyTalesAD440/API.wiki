@@ -4,7 +4,7 @@ The Merry Fairy Tales API
 
 **Version:** 1.0
 
-**License:** [Apache 2.0 - Swagger UI](http://www.apache.org/licenses/LICENSE-2.0.html)
+**License:** 
 
 [Find more info here](https://developers.google.com/accounts/docs/OAuth2)
 ### Security
