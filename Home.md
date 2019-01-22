@@ -1,4 +1,4 @@
-[home]: MerryFairyTales API
+MerryFairyTales API
 ===================
 The Merry Fairy Tales API
 
