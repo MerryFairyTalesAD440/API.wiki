@@ -1,4 +1,3 @@
-## Azure Blob Storage
 ### References:
 ##### https://github.com/Azure-Samples/storage-blobs-dotnet-quickstart
 ##### https://docs.microsoft.com/en-us/rest/api/storageservices/blob-service-rest-api
