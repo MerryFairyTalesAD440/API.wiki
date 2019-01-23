@@ -148,3 +148,7 @@ public static async Task<HttpResponseMessage> Run(HttpRequestMessage req, TraceW
 
 **34. Navigate back to step 16 and paste it in the browser window.**
 **35. sign in to your Microsoft account, and it will redirect you back to see the URL.**
+
+
+
+# EXAMPLE: https://testapi01-22-19.azurewebsites.net/api/books/
