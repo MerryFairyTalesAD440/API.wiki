@@ -18,8 +18,8 @@
             },
             {
               "language": "fr_FR",
-              "text": "https://contenturl_es-ES_UNIQUE_ID.txt",
-              "audio": "https://audiourl._es-ES_UNIQUE_ID.mp3"
+              "text": "https://contenturl_fr_FR_UNIQUE_ID.txt",
+              "audio": "https://audiourl._fr_FR_UNIQUE_ID.mp3"
             }
           ]
         },
@@ -34,8 +34,8 @@
             },
             {
               "language": "fr_FR",
-              "text": "https://contenturl_es-ES_UNIQUE_ID.txt",
-              "audio": "https://audiourl._es-ES_UNIQUE_ID.mp3"
+              "text": "https://contenturl_fr_FR_UNIQUE_ID.txt",
+              "audio": "https://audiourl._fr_FR_UNIQUE_ID.mp3"
             }
           ]
         }
