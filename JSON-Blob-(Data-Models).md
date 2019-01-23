@@ -1,3 +1,6 @@
+### Latest JSON Blob as discussed 1/22/2019 in class.
+The image url is now under each pages and not language specific.
+
 ```
 {
   "book": [
@@ -8,7 +11,7 @@
       "author": "Marcia Brown",
       "pages": [
         {
-          "number": "1",
+          "number": 1,
           "image_url": "https://imageurl_page1_image1.png",
           "languages": [
             {
@@ -24,7 +27,7 @@
           ]
         },
         {
-          "number": "2",
+          "number": 2,
           "image_url": "https://imageurl_page2_image2.png",
           "languages": [
             {
