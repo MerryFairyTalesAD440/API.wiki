@@ -10,7 +10,7 @@ The Merry Fairy Tales API
 **License:** 
 
 [Find more info here](https://developers.google.com/accounts/docs/OAuth2)
-# Security
+### Security
 ---
 **Oauth Security**  
 
