@@ -8,7 +8,7 @@ The reasoning behind this is that by using the Serverless (Azure functions) mode
 
 Azure SQL DB’s are expensive (~$184.10 / month -> [https://azure.microsoft.com/en-us/pricing/details/sql-database/single/](https://azure.microsoft.com/en-us/pricing/details/sql-database/single/)), so let’s go with CosmosDB (~ $20 / month -> [https://azure.microsoft.com/en-us/pricing/details/cosmos-db/](https://azure.microsoft.com/en-us/pricing/details/cosmos-db/)). Then we already decided the best way to store the files associated with our JSON is via a BLOB, so we can also add Blob storage.
 
-According to the attached screenshot from the link above the total cost of CosmosDB would be ~$17.52 + $0.25 / gb / month. 
+According to the link above the total cost of CosmosDB would be ~$17.52 + $0.25 / gb / month. 
 However I found a link that says “Currently the minimum price for both database and the container-based throughput is $24/month” and Scale increment costs are $6 /month -> https://docs.microsoft.com/en-us/azure/cosmos-db/how-pricing-works
 
 ### Difficulties:
