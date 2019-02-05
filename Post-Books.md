@@ -1,6 +1,7 @@
 **Task 1** (1 hour): Researched how to create REST calls in C# with Azure Functions. Spent some time looking at different examples and trying to understand how all the parts would work together for our project.
 
 **Task 2** (2 hours): I updated the Swagger page to have a JSON book object as a parameter for the API calls, rather than form data. I also put Maria's updated model in yaml file. The updated yaml file has been committed to the swagger branch of the API repo. I also uploaded a swagger-ui-dist folder on that branch. If you download that folder to your computer and click on the index.html file, it will run our API documentation in the Swagger UI. It doesn't work in Chrome when running locally, but you can use Firefox or Edge. At some point, we'll want to incorporate this swagger documentation page into our project.
+https://github.com/MerryFairyTalesAD440/API/tree/swagger
 
 **Task 3** (1 hour): Downloaded all the software and tools needed for development, including VS Code and necessary extensions, and got development environment set up. Did some research on what tools were needed. Provisioned testing resources from DevOps team.
 
@@ -11,7 +12,10 @@
 I haven't deployed my Function to our class project yet, because it still needs to be integrated with Brad's container creation function and Francesco's write to Cosmos DB function. Also, I haven't implemented the Google auth part yet, but I did some research on how to implement it. These will be my next steps, but they probably won't happen till Sprint 3. 
 (Estimate for this sprint: 5 hours, Actual total: 8 hours)
 
-My test implementation is at this url:
+Code:
+https://github.com/MerryFairyTalesAD440/API/tree/post-books-function
+
+Url for my test implementation:
 https://melanieoneboxfunctionsprint2.azurewebsites.net/api/books
 
 In the body of the POST call, put a JSON book in this format:
