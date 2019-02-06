@@ -15,8 +15,11 @@ I haven't deployed my Function to our class project yet, because it still needs 
 Code:
 https://github.com/MerryFairyTalesAD440/API/tree/post-books-function
 
-Url for my test implementation:
-https://melanieoneboxfunctionsprint2.azurewebsites.net/api/books
+My Post Books API call can be tested here:
+http://www.apirequest.io/5c5af70d9dfa290001266f91?at=eyJhcHAiOiI1YzVhZjcwZDlkZmEyOTAwMDEyNjZmOTEiLCJhdWQiOiI2dVowbk9qZnJyOE5JajRyOEk2Tk51clN2RjdWWTJtTCIsInZlciI6IjEiLCJvcmciOiIwOjAiLCJwZXJtaXNzaW9ucyI6eyIwOjAiOnsic2NwIjoiY3JlYXRlOndvcmtzcGFjZXMgcmVhZDp3b3Jrc3BhY2VzIHVwZGF0ZTp3b3Jrc3BhY2VzIGRlbGV0ZTp3b3Jrc3BhY2VzIn19LCJleHAiOjE1NTIwMDMyMDAsImp0aSI6IjA2ZGNiYTZiLWM2YjEtNGM2Zi05NzVhLTNlMDg4MTQ1MDdkMCJ9.4-QW-56Bn9-uIwuc2KaO3PIDGhIxoukB1klxz5a6lRA
+
+Url:
+POST  https://melanieoneboxfunctionsprint2.azurewebsites.net/api/books
 
 In the body of the POST call, put a JSON book in this format:
 
