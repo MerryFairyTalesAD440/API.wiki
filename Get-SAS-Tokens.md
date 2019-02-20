@@ -20,6 +20,9 @@ Refactor project and deploy to class account.  Test uploading images and text fi
 Project successfully deployed and uploaded to github.
 Time 1.0 hr
 
+### Function url
+https://merryfairytales.azurewebsites.net/api/getSAS
+
 ### Set up Key Vault in Azure and Refactor project
 Set up Key Vault and refactor project to use Key Vault.
 Test locally, deploy, and test class account.
