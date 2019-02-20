@@ -21,7 +21,7 @@ Project successfully deployed and uploaded to github.
 Time 1.0 hr
 
 ### Function url
-https://merryfairytales.azurewebsites.net/api/getSAS
+https://merryfairytales.azurewebsites.net/api/getsas
 
 ### Set up Key Vault in Azure and Refactor project
 Set up Key Vault and refactor project to use Key Vault.
