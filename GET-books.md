@@ -18,6 +18,16 @@ For this time, I created a dummy data to list all books.
 7. Test the function locally.
 [GET] http://localhost:7071/api/books
 
+_Note: Versioning in Azure Functions_
+The simplest pattern to implement versioning in Azure Functions is using URLs. The HttpTriggerAttribute allows the definition of a custom route where the expected version is set.
+
+```
+[FunctionName("books")]
+        public static async Task<IActionResult> Run(
+            [HttpTrigger(AuthorizationLevel.Anonymous, "get", Route = "v1/books")] HttpRequest req,
+            ILogger log)
+```
+
 8. Publish the project to Azure.
 
 9. Test the function in Azure.
@@ -33,7 +43,9 @@ https://merry-fairy-tales.azurewebsites.net/api/books
 Pull Request:
 https://github.com/MerryFairyTalesAD440/API/pull/31
 
+
 Time Spent: 7 hrs
+
 Time Estimated: 5 hrs
 
 
