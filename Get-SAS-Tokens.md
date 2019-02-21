@@ -21,7 +21,9 @@ Project successfully deployed and uploaded to github.
 Time 1.0 hr
 
 ### Function url
-https://merryfairytales.azurewebsites.net/api/getsas
+https://merryfairytales.azurewebsites.net/v1/sastoken
+
+post json "containername" : "name-of-container" in the body
 
 ### Set up Key Vault in Azure and Refactor project
 Set up Key Vault and refactor project to use Key Vault.
