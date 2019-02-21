@@ -31,14 +31,14 @@ The simplest pattern to implement versioning in Azure Functions is using URLs. T
 8. Publish the project to Azure.
 
 9. Test the function in Azure.
-https://merry-fairy-tales.azurewebsites.net/api/books
+https://merry-fairy-tales.azurewebsites.net/api/v1/books
 
 Followed all the above steps through Azure documentation here:
 https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-function-vs-code
 
 
 Working implementation:
-https://merry-fairy-tales.azurewebsites.net/api/books
+https://merry-fairy-tales.azurewebsites.net/api/v1/books
 
 Pull Request:
 https://github.com/MerryFairyTalesAD440/API/pull/31
