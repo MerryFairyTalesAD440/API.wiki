@@ -33,7 +33,7 @@ https://merry-fairy-tales.azurewebsites.net/api/books
 Pull Request:
 https://github.com/MerryFairyTalesAD440/API/pull/31
 
-Time Spent: 5 hrs
+Time Spent: 7 hrs
 Time Estimated: 5 hrs
 
 
