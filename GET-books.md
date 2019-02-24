@@ -42,6 +42,7 @@ https://merry-fairy-tales.azurewebsites.net/api/v1/books
 
 Pull Request:
 https://github.com/MerryFairyTalesAD440/API/pull/31
+
 New pull request to merge to develop branch: https://github.com/MerryFairyTalesAD440/API/pull/35
 
 Time Spent: 7 hrs
