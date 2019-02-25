@@ -9,17 +9,16 @@ https://github.com/MerryFairyTalesAD440/API/tree/swagger
 
 **Task 5** (1 hour): Talked to Brad and did some research about how to call an Azure Function from within another Function. We think maybe Azure Durable Functions might make sense for this. I also updated my function to set a GUID for the book id, which will also be used as the id when stored in Cosmos DB. This id will be used to retrieve the book when the books/{id} call gets implemented. I decided to have the Post Books call return the whole JSON book object, including the id (rather than just the id).
 
-I haven't deployed my Function to our class project yet, because it still needs to be integrated with Brad's container creation function and Francesco's write to Cosmos DB function. Also, I haven't implemented the Google auth part yet, but I did some research on how to implement it. These will be my next steps, but they probably won't happen till Sprint 3. 
-(Estimate for this sprint: 5 hours, Actual total: 8 hours)
+**Task 6** (3 hours): Last week, my testing Cosmos DB database was deleted and so my function no longer connected to a database. It turns out that the testing database was set up as Cosmos DB that used the SQL API, but the new common resources created for testing uses the Mongo API. This means that the code I had for added a book to the database doesn't work anymore. I spend some time researching the differences, but ultimately my task for Sprint 2 did not require connection to the database. Therefore, I decided to refactor my function to just return a generated GUID which represents the book id for the newly added book.
 
-Code:
+My code:
 https://github.com/MerryFairyTalesAD440/API/tree/post-books-function
 
 My Post Books API call can be tested here:
-http://www.apirequest.io/5c5af70d9dfa290001266f91?at=eyJhcHAiOiI1YzVhZjcwZDlkZmEyOTAwMDEyNjZmOTEiLCJhdWQiOiI2dVowbk9qZnJyOE5JajRyOEk2Tk51clN2RjdWWTJtTCIsInZlciI6IjEiLCJvcmciOiIwOjAiLCJwZXJtaXNzaW9ucyI6eyIwOjAiOnsic2NwIjoiY3JlYXRlOndvcmtzcGFjZXMgcmVhZDp3b3Jrc3BhY2VzIHVwZGF0ZTp3b3Jrc3BhY2VzIGRlbGV0ZTp3b3Jrc3BhY2VzIn19LCJleHAiOjE1NTIwMDMyMDAsImp0aSI6IjA2ZGNiYTZiLWM2YjEtNGM2Zi05NzVhLTNlMDg4MTQ1MDdkMCJ9.4-QW-56Bn9-uIwuc2KaO3PIDGhIxoukB1klxz5a6lRA
+https://www.apirequest.io/5c7373852a90660001b0549f?at=eyJhcHAiOiI1YzczNzM4NTJhOTA2NjAwMDFiMDU0OWYiLCJhdWQiOiI2dVowbk9qZnJyOE5JajRyOEk2Tk51clN2RjdWWTJtTCIsInZlciI6IjEiLCJvcmciOiIwOjAiLCJwZXJtaXNzaW9ucyI6eyIwOjAiOnsic2NwIjoiY3JlYXRlOndvcmtzcGFjZXMgcmVhZDp3b3Jrc3BhY2VzIHVwZGF0ZTp3b3Jrc3BhY2VzIGRlbGV0ZTp3b3Jrc3BhY2VzIn19LCJleHAiOjE1NTM2NDQ4MDAsImp0aSI6IjgxMDdiZTA3LTFkNTItNDQ4ZC1hZmUxLWYwYThlMjRlMDVjNiJ9.Fe_wVREZt-6qIneOs9-9wkQbIRMXE9OpqXjYIUlLpdQ
 
 Url:
-POST  https://melanieoneboxfunctionsprint2.azurewebsites.net/api/books
+POST  https://melanieoneboxfunctionsprint2.azurewebsites.net/v1/books
 
 In the body of the POST call, put a JSON book in this format:
 
@@ -29,11 +28,6 @@ In the body of the POST call, put a JSON book in this format:
   "author": "J.K. Rowling"
 }
 
-It will return a JSON book in this format:
+It will return a book id for the newly added book (just dummy data for now):
 
-{
-  "id": "4c1b1f99-c742-435b-a31e-fe1d2540568e",
-  "title": "Harry Potter",
-  "description": "An orphaned 11 year old boy discovers he's a wizard.",
-  "author": "J.K. Rowling"
-}
+"4c1b1f99-c742-435b-a31e-fe1d2540568e"
