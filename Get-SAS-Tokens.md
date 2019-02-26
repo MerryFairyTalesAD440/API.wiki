@@ -41,3 +41,6 @@ Set up Key Vault and refactor project to use Key Vault.
 Test locally, deploy, and test class account.
 Tests successful.  Update github repo
 Time 1.5 hr
+
+### Total time spent on feature
+8 hrs
