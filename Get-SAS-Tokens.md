@@ -25,6 +25,10 @@ https://merryfairytales.azurewebsites.net/v1/sastoken
 
 post json "containername" : "name-of-container" in the body
 
+function will check for if the container exists, if it does, it will respond with a token.  if the container doesn't exist it will return an error letting the client know there is no such container.
+
+if the wrong parameters are passed, function returns an error message letting the client know the wrong info was passed and gives an example of what should be posted.
+
 ### Curl commands
 Windows curl command - 
 curl -X POST -d "{'container':'getsastoken'}" -v -i "https://merryfairytales.azurewebsites.net/v1/sastoken"
