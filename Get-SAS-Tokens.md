@@ -25,6 +25,13 @@ https://merryfairytales.azurewebsites.net/v1/sastoken
 
 post json "containername" : "name-of-container" in the body
 
+###Curl commands
+Window curl command - 
+curl -X POST -d "{'container':'getsastoken'}" -v -i "https://merryfairytales.azurewebsites.net/v1/sastoken"
+
+Linux curl command -
+curl -X POST -d '{"container":"getsastoken"}' -v -i 'https://merryfairytales.azurewebsites.net/v1/sastoken'
+
 ### Set up Key Vault in Azure and Refactor project
 Set up Key Vault and refactor project to use Key Vault.
 Test locally, deploy, and test class account.
