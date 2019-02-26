@@ -2,7 +2,7 @@ Please see 1 possible currently working implementation for creating a document i
 
 The function can be called from:
 
-[https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/api/writeDoc?code=7JOUz0FWc/qM8RQ8Ka7Ksvm8mYFaiiCyxx1Io15nIViqN2R14CPMyQ==](https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/api/writeDoc?code=7JOUz0FWc/qM8RQ8Ka7Ksvm8mYFaiiCyxx1Io15nIViqN2R14CPMyQ==)
+https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/writeDoc
 
 And the following JSON can be passed in the body of the POST request:
 
