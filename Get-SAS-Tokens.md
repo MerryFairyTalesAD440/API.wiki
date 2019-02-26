@@ -26,7 +26,7 @@ https://merryfairytales.azurewebsites.net/v1/sastoken
 post json "containername" : "name-of-container" in the body
 
 ### Curl commands
-Window curl command - 
+Windows curl command - 
 curl -X POST -d "{'container':'getsastoken'}" -v -i "https://merryfairytales.azurewebsites.net/v1/sastoken"
 
 Linux curl command -
