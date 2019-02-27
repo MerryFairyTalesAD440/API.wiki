@@ -30,8 +30,8 @@ function will check for if the container exists, if it does, it will respond wit
 if the wrong parameters are passed, function returns an error message letting the client know the wrong info was passed and gives an example of what should be posted.
 
 Function config keys -
-    KEY_VAULT_URI     * Key Vault Uri
-    STORAGE_NAME      * Storage Account
+    KEY_VAULT_URI      <Key Vault Uri>
+    STORAGE_NAME       <Storage Account>
 
 ### Curl commands
 Windows curl command - 
