@@ -28,6 +28,15 @@ The simplest pattern to implement versioning in Azure Functions is using URLs. T
             ILogger log)
 ```
 
+Or the other way is to set the Route = null in the function and add the following in host.json file: 
+```
+"extensions": {
+    "http": {
+      "routePrefix": "v1"
+    }
+}
+```
+
 8. Publish the project to Azure.
 
 9. Test the function in Azure.
@@ -40,8 +49,6 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-fu
 Working implementation:
 https://merry-fairy-tales.azurewebsites.net/api/v1/books
 
-Pull Request:
-https://github.com/MerryFairyTalesAD440/API/pull/31
 
 New pull request to merge to develop branch: https://github.com/MerryFairyTalesAD440/API/pull/35
 
