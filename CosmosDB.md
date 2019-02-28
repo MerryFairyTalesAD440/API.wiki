@@ -14,6 +14,7 @@ And the following JSON can be passed in the body of the POST request:
 }`
 
 ### usage:
+MacOS :
 ```
 curl -X POST -d '{ 
  "id":"0", 
@@ -21,4 +22,13 @@ curl -X POST -d '{
  "description" : "children'\''s book", 
  "author":"random author" 
 }' -v -i 'https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/writeDoc'
+```
+Windows :
+```
+curl -X POST -d "{ 
+ 'id':'0', 
+ 'title' : 'Cinderella', 
+ 'description' : 'childrens book', 
+'author':'random author' 
+}" -v -i "https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/writeDoc"
 ```
