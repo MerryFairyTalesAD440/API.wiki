@@ -6,9 +6,9 @@
 
 
 ### KEY VAULT KEYS STORED IN JSON FORMAT
-{
+* {
 	* "COSMOS_URI":"",
 	* "COSMOS_KEY":"",
 	* "COSMOS_DB":"",
 	* "COSMOS_COLLECTION":""
-}
+* }
