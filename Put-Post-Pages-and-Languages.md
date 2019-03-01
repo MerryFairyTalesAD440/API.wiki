@@ -2,7 +2,7 @@
 
 ### APPLICATION KEYS
 
-"COSMOS_NAME":"ad440cosmosdb-dev"
+"COSMOS_NAME":"ad440cosmosdb-dev"<b/>
 "KEY_VAULT_URI":"https://ad440keyvault-dev.vault.azure.net/"
 
 
