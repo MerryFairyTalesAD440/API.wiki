@@ -1,13 +1,12 @@
+## Function Configuration -
 
-Function Configuration -
-
-APPLICATION KEYS
+### APPLICATION KEYS
 
 "COSMOS_NAME":"ad440cosmosdb-dev"
 "KEY_VAULT_URI":"https://ad440keyvault-dev.vault.azure.net/"
 
 
-KEY VAULT KEYS STORED IN JSON FORMAT
+### KEY VAULT KEYS STORED IN JSON FORMAT
 {
 	"COSMOS_URI":"",
 	"COSMOS_KEY":"",
