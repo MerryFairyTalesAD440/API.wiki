@@ -15,7 +15,7 @@ My code:
 https://github.com/MerryFairyTalesAD440/API/tree/post-books-function
 
 My Post Books API call can be tested here:
-https://www.apirequest.io/5c7373852a90660001b0549f?at=eyJhcHAiOiI1YzczNzM4NTJhOTA2NjAwMDFiMDU0OWYiLCJhdWQiOiI2dVowbk9qZnJyOE5JajRyOEk2Tk51clN2RjdWWTJtTCIsInZlciI6IjEiLCJvcmciOiIwOjAiLCJwZXJtaXNzaW9ucyI6eyIwOjAiOnsic2NwIjoiY3JlYXRlOndvcmtzcGFjZXMgcmVhZDp3b3Jrc3BhY2VzIHVwZGF0ZTp3b3Jrc3BhY2VzIGRlbGV0ZTp3b3Jrc3BhY2VzIn19LCJleHAiOjE1NTM2NDQ4MDAsImp0aSI6IjgxMDdiZTA3LTFkNTItNDQ4ZC1hZmUxLWYwYThlMjRlMDVjNiJ9.Fe_wVREZt-6qIneOs9-9wkQbIRMXE9OpqXjYIUlLpdQ
+https://www.apirequest.io
 
 Url:
 POST  https://melanieoneboxfunctionsprint2.azurewebsites.net/v1/books
