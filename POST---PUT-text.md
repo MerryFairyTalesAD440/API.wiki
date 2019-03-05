@@ -10,7 +10,7 @@ curl -X POST -d '{
 
 Windows
 ```
-curl -X POST -d “{
-	‘text’ : ‘https://myupdatedtexturl.txt'
-}” -v -i “https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text”
+curl -X POST -d "{
+	'text' : 'https://myupdatedtexturl.txt'
+}" -v -i "https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text"
 ```
