@@ -46,7 +46,7 @@ curl -X POST -d '{
 }' -v -i 'https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text'
 ```
 
-Windows
+Windows (returns 404: book not found since we are posting fewer pages than the existing book has in the db)
 ```
 curl -X POST -d "{
     'id': 'foobar',
