@@ -6,7 +6,7 @@
 
 # POST /books function:
 
-POST https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books
+### POST https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books
 request body:
 { "title": "Harry Potter", "description": "An orphaned 11 year old boy discovers he's a wizard.", "author": "J.K. Rowling" }
 
@@ -16,7 +16,7 @@ response:
 
 # PUT /books/{bookid} function:
 
-PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/{bookid}
+### PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/{bookid}
 path variable: 
 bookid f7603c88-278c-4211-bfc8-549644172954
 request body:
