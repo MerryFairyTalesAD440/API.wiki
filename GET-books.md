@@ -47,7 +47,7 @@ https://docs.microsoft.com/en-us/azure/azure-functions/functions-create-first-fu
 
 
 Working implementation:
-https://merry-fairy-tales.azurewebsites.net/api/v1/books
+https://merry-fairy-tales.azurewebsites.net/v1/books
 
 
 New pull request to merge to develop branch: https://github.com/MerryFairyTalesAD440/API/pull/35
