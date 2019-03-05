@@ -6,15 +6,16 @@
 
 # POST /books function:
 
+POST https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books
 request body:
 { "title": "Harry Potter", "description": "An orphaned 11 year old boy discovers he's a wizard.", "author": "J.K. Rowling" }
-PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books
-It will return a book id for the newly added book
 
+It will return a book id for the newly added book
 response:
 4c1b1f99-c742-435b-a31e-fe1d2540568e
 
 # PUT /books/{bookid} function:
+
 PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/{bookid}
 path variable: 
 bookid f7603c88-278c-4211-bfc8-549644172954
