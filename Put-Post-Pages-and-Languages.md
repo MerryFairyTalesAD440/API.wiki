@@ -20,8 +20,8 @@
 Functions verify route variables are in json object.  Rejects request if they are not.
 
 ### Recommend using Postman
-https://www.getpostman.com/downloads
-https://app.getpostman.com/join-team?invite_code=e7c84b51d729a17ccf727338a13d5ff2
+* https://www.getpostman.com/downloads
+* https://app.getpostman.com/join-team?invite_code=e7c84b51d729a17ccf727338a13d5ff2
 
 ### Development URL - 
 https://ad440-dev-function.azurewebsites.net/v1/
