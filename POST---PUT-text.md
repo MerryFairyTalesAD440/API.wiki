@@ -4,13 +4,13 @@ created a function to update the text_url field of the AD440 CosmosDB instance w
 MacOS
 ```
 curl -X POST -d '{
-	"text" : "https://myupdatedtexturl.txt"
+	"text_url" : "https://myupdatedtexturl.txt"
 }' -v -i 'https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text'
 ```
 
 Windows
 ```
 curl -X POST -d "{
-	'text' : 'https://myupdatedtexturl.txt'
+	'text_url' : 'https://myupdatedtexturl.txt'
 }" -v -i "https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text"
 ```
