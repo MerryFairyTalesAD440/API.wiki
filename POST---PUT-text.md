@@ -4,13 +4,73 @@ created a function to update the text_url field of the AD440 CosmosDB instance w
 MacOS
 ```
 curl -X POST -d '{
-	"text_url" : "https://myupdatedtexturl.txt"
+    "id": "foobar",
+    "description": "test",
+    "author": "barbaz",
+    "cover_image": "blank2",
+    "title": "aBook",
+    "pages": [
+        {
+            "number": "1",
+            "image_url": "https://imageurl_page1_image1.png",
+            "languages": [
+                {
+                    "language": "en_US",
+                    "text_url": "https://myupdatedtexturl.txt",
+                    "audio_url": null
+                },
+                {
+                    "language": "fr_FR",
+                    "text_url": "helloworld",
+                    "audio_url": null
+                }
+            ]
+        },
+        {
+            "number": "2",
+            "image_url": "https://imageurl_page2_image2.png",
+            "languages": [
+                {
+                    "language": "en_US",
+                    "text_url": "mytesturl.txt",
+                    "audio_url": null
+                },
+                {
+                    "language": "fr_FR",
+                    "text_url": "francescoTestUrl.txt",
+                    "audio_url": null
+                }
+            ]
+        }
+    ]
 }' -v -i 'https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text'
 ```
 
 Windows
 ```
 curl -X POST -d "{
-	'text_url' : 'https://myupdatedtexturl.txt'
+    'id': 'foobar',
+    'description': 'test',
+    'author': 'barbaz',
+    'cover_image': 'blank2',
+    'title': 'aBook',
+    'pages': [
+        {
+            'number': '1',
+            'image_url': 'https://imageurl_page1_image1.png',
+            'languages': [
+                {
+                    'language': 'en_US',
+                    'text_url': 'https://myupdatedtexturl.txt',
+                    'audio_url': null
+                },
+                {
+                    'language': 'fr_FR',
+                    'text_url': 'helloworld',
+                    'audio_url': null
+                }
+            ]
+        }
+    ]
 }" -v -i "https://ad4401boxfransprint263s2plkbwxejg.azurewebsites.net/v1/books/francesco/pages/1/languages/en_US/text"
 ```
