@@ -15,7 +15,9 @@
 * }
 
 
+ 
 ### To Test
+Functions verify route variables are in json object.  Rejects request if they are not.
 
 ### Recommend using Postman
 https://www.getpostman.com/downloads/
