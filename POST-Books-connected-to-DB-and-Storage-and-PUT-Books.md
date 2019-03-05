@@ -7,19 +7,19 @@
 # POST /books function:
 
 ### POST https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books
-request body:
+#### request body:
 { "title": "Harry Potter", "description": "An orphaned 11 year old boy discovers he's a wizard.", "author": "J.K. Rowling" }
 
-It will return a book id for the newly added book
-response:
+
+#### response:
 4c1b1f99-c742-435b-a31e-fe1d2540568e
 
 # PUT /books/{bookid} function:
 
 ### PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/{bookid}
-path variable: 
+#### path variable: 
 bookid f7603c88-278c-4211-bfc8-549644172954
-request body:
+#### request body:
 	{
 	  "id": "f7603c88-278c-4211-bfc8-549644172954",
           "description": "This lovely French children's book teaches lessons about life and human nature.",
@@ -27,8 +27,7 @@ request body:
 	  "title": "The Little Prince"
 	}
 
-response:
-200 OK
+#### response:
 {"id":"f7603c88-278c-4211-bfc8-549644172954","description":"This lovely French children's book teaches lessons about life and human nature.","author":" Antoine de Saint-Exupery","cover_image":null,"title":"The Little Prince","pages":null}
-or
-404 Not found - if bookid is not found in database
+
+Will return 404 if bookid not found
