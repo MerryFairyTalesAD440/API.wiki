@@ -15,6 +15,7 @@
 5. Call the DeleteDocumentAsync with docUri and request options.
 Note: RequestOptions is required with partition key setup because the cosmosdb was setup to have partition key.
 The key can be found from database > collection > scale and settings partition key. The partition key is: title
+6. Return 200 for successfully deleted book.
 
 Example:
 
