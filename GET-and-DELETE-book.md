@@ -1,13 +1,15 @@
 ### Working Implementation:
 
-GET books:
+**GET books:**
+
 `https://merry-fairy-tales.azurewebsites.net/v1/books`
 
 
-DELETE book/{bookId}:
-`https://merry-fairy-tales.azurewebsites.net/v1/books/{bookId}?code=LtctgqDYSTNYMv/0d0l7PM3Pxl6IDoX0QCieaLD5g79az3RmESejGQ==`
+**DELETE book/{bookId}:**
 
-Replace the {bookId} with the id you want to delete.
+`https://merry-fairy-tales.azurewebsites.net/v1/books/{bookId}`
+
+_Replace the {bookId} with the id you want to delete._
 
 
 ### Pull Request:
