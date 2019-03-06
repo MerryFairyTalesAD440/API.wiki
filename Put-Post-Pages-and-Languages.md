@@ -28,6 +28,7 @@ https://ad440-dev-function.azurewebsites.net/v1/
 
 ### Post/Put Pages URL-
 https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
+https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
 
 ### Post/Put Languages URL- 
 https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
@@ -36,6 +37,7 @@ https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/la
 ### Sample Paths for objects that exist in DB
 https://ad440-dev-function.azurewebsites.net/v1/books/72a1/pages/2/language/fr_FR
 https://ad440-dev-function.azurewebsites.net/v1/books/72a1/pages/2/
+https://ad440-dev-function.azurewebsites.net/v1/books/72a1/pages
 
 
 ### JSON Objetct to test with
