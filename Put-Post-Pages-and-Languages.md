@@ -55,26 +55,24 @@ Other endpoints in the works for this week.
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
 * 200 - "message" :
       * "page" :
+----------------------------------------------------------------------------------------------------------------------
+### Put Page
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
+* Pass book object in body
+* 200 -Page language successfully updated.
+---------------------------------------------------------------------------------------------------------------------
+### Post Language
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
+* Post book object in body
+* 200 - "message":
+      * "language":
+---------------------------------------------------------------------------------------------------------------------
+### Put Language
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
+* Put book object in body
+* 200 - Page language successfully updated.
 
-Put Page
-https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
-Pass book object in body
-200 -Page language successfully updated.
-
-Post Language
-
-https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
-Post book object in body
-200 - "message":
-      "language":
-
-Put Language
-
-https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
-Put book object in body
-200 - Page language successfully updated.
-
-
+--------------------------------------------------------------------------------------------------------------------
 ### JSON Objetct to test with
 
 {
