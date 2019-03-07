@@ -39,6 +39,41 @@ https://merryfairytales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/langu
 * https://merryfairytales.azurewebsites.net/v1/books/72a1/pages/2/
 * https://merryfairytales.azurewebsites.net/v1/v1/books/72a1/pages
 
+## Working Development Endpoints
+Other endpoints in the works for this week.
+
+###Sas token generation-
+
+* https://ad440-dev-function.azurewebsites.net/v1/sastoken
+* * post { "container" : "merryfairytalesassets"  }
+* * 200 - "uri":
+      "token":
+      "message":
+
+
+Post Page
+https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
+200 - "message" :
+      "page" :
+
+Put Page
+https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
+Pass book object in body
+200 -Page language successfully updated.
+
+Post Language
+
+https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
+Post book object in body
+200 - "message":
+      "language":
+
+Put Language
+
+https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
+Put book object in body
+200 - Page language successfully updated.
+
 
 ### JSON Objetct to test with
 
