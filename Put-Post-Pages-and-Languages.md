@@ -46,15 +46,12 @@ Other endpoints in the works for this week.
 
 * https://ad440-dev-function.azurewebsites.net/v1/sastoken
 * post { "container" : "merryfairytalesassets"  }
-*  200 - "uri":
-     *  "token":
-     *  "message":
+*  200 - "uri":  &  "token":  &  "message":
 
 ----------------------------------------------------------------------------------------------------------------------
 ### Post Page
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
-* 200 - "message" :
-         * "page" :
+* 200 - "message"  &   "page" :
 ----------------------------------------------------------------------------------------------------------------------
 ### Put Page
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
@@ -64,8 +61,7 @@ Other endpoints in the works for this week.
 ### Post Language
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
 * Post book object in body
-* 200 - "message":
-      * "language":
+* 200 - "message":  &  "language":
 ---------------------------------------------------------------------------------------------------------------------
 ### Put Language
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
