@@ -54,7 +54,7 @@ Other endpoints in the works for this week.
 ### Post Page
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
 * 200 - "message" :
-      * "page" :
+         * "page" :
 ----------------------------------------------------------------------------------------------------------------------
 ### Put Page
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
