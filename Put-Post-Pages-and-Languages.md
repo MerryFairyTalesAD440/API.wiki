@@ -42,19 +42,19 @@ https://merryfairytales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/langu
 ## Working Development Endpoints
 Other endpoints in the works for this week.
 
-###Sas token generation-
+### Sas token generation-
 
 * https://ad440-dev-function.azurewebsites.net/v1/sastoken
-* * post { "container" : "merryfairytalesassets"  }
-* * 200 - "uri":
-      "token":
-      "message":
+* post { "container" : "merryfairytalesassets"  }
+*  200 - "uri":
+     *  "token":
+     *  "message":
 
-
-Post Page
-https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
-200 - "message" :
-      "page" :
+----------------------------------------------------------------------------------------------------------------------
+### Post Page
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
+* 200 - "message" :
+      * "page" :
 
 Put Page
 https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
