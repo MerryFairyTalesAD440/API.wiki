@@ -18,7 +18,7 @@
 
 ### PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/{bookid}
 Replace the bookid variable in url with the actual id, like this:
-#### https://melanieoneboxfunctionsprint4.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954
+#### https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954
 
 #### request body:
 	{
