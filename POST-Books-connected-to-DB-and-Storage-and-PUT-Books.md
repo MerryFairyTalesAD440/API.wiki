@@ -17,10 +17,9 @@
 # PUT /books/{bookid} function:
 
 ### PUT https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/{bookid}
-(depending on which REST client you use to call the endpoint, you may need to add a $ before {bookid} - like this:
-https://melanieoneboxfunctionsprint3.azurewebsites.net/v1/books/${bookid} )
-#### path variable: 
-**bookid** f7603c88-278c-4211-bfc8-549644172954
+Replace the bookid variable in url with the actual id, like this:
+#### https://melanieoneboxfunctionsprint4.azurewebsites.net/v1/books/e6bc8a20-6969-490b-89f0-e6b78b585771
+
 #### request body:
 	{
 	  "id": "f7603c88-278c-4211-bfc8-549644172954",
