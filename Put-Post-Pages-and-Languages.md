@@ -50,7 +50,7 @@ Other endpoints in the works for this week.
 
 ----------------------------------------------------------------------------------------------------------------------
 
-## Page routing
+# Page routing
 
 
 ### Post Page in Book
@@ -83,7 +83,9 @@ Other endpoints in the works for this week.
 * 200 - Page Object
 
 ------------------------------------------------------------------------------------------------------------------
-## Language routing 
+
+# Language routing 
+
 
 ### Get All Languages For Page
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language
