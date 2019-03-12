@@ -99,7 +99,7 @@ Other endpoints in the works for this week.
 
 ----------------------------------------------------------------------------------------------------------------
 
-## Delete Language from Page
+### Delete Language from Page
 *  https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
 *  200 - "message" : "Language successfully removed."
 
