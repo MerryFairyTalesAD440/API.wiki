@@ -49,26 +49,73 @@ Other endpoints in the works for this week.
 *  200 - "uri":  &  "token":  &  "message":
 
 ----------------------------------------------------------------------------------------------------------------------
-### Post Page
+
+## Page routing
+
+
+### Post Page in Book
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/
 * 200 - "message"  &   "page" :
+
 ----------------------------------------------------------------------------------------------------------------------
-### Put Page
+
+### Put Page in Book
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
 * Pass book object in body
 * 200 -Page language successfully updated.
+
 ---------------------------------------------------------------------------------------------------------------------
-### Post Language
+
+### Get Pages from Book
+*  https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages
+*  200 - List of Pages
+
+-------------------------------------------------------------------------------------------------------------------
+
+### Delete Page from Book
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
+* 200 - "message" : "Page successfully deleted."
+
+------------------------------------------------------------------------------------------------------------------
+
+### Get Page of Book
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}
+* 200 - Page Object
+
+------------------------------------------------------------------------------------------------------------------
+## Language routing 
+
+### Get All Languages For Page
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language
+*  200 - List of Languages
+
+-----------------------------------------------------------------------------------------------------------------
+
+### Get Language on Page
+* https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
+* 200 - Language Object
+
+----------------------------------------------------------------------------------------------------------------
+
+## Delete Language from Page
+*  https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
+*  200 - "message" : "Language successfully removed."
+
+---------------------------------------------------------------------------------------------------------------
+
+### Post Language in Book
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
 * Post book object in body
 * 200 - "message":  &  "language":
+
 ---------------------------------------------------------------------------------------------------------------------
-### Put Language
+### Put Language in Book
 * https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/language/{languagecode}
 * Put book object in body
 * 200 - Page language successfully updated.
 
 --------------------------------------------------------------------------------------------------------------------
+
 ### JSON Objetct to test with
 
 {
