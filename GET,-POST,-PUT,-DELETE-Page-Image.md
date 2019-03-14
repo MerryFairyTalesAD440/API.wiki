@@ -51,7 +51,7 @@ Once deployed to Azure, don't forget to add the following in the application set
 **STORAGE_NAME : ad440devstore**
 
 ### Working Implementation:
-https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/imageurl
+https://merry-fairy-tales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/imageurl
  * GET will return the image url that was stored in the Azure Storage container blob
  * POST is for uploading new image for the page
  * PUT is for updating the image for the page (this will replace the old image and delete from container)
