@@ -46,6 +46,9 @@
 5. Call the blockBlob.DeleteIfExistsAsync() to delete it in the container blob
 6. Update the json blob to set the imageurl as null.
 	
+Once deployed to Azure, don't forget to add the following in the application settings of the function:
+
+**STORAGE_NAME : ad440devstore**
 
 ### Working Implementation:
 https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/imageurl
