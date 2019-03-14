@@ -35,9 +35,9 @@ https://merryfairytales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/langu
 
 
 ### Sample Paths for objects that exist in DB
-* https://merryfairytales.azurewebsites.net/v1/books/72a1/pages/2/language/fr_FR
-* https://merryfairytales.azurewebsites.net/v1/books/72a1/pages/2/
-* https://merryfairytales.azurewebsites.net/v1/v1/books/72a1/pages
+* https://merryfairytales.azurewebsites.net/v1/books/91/pages/2/language/fr_FR
+* https://merryfairytales.azurewebsites.net/v1/books/91/pages/2/
+* https://merryfairytales.azurewebsites.net/v1/v1/books/91/pages
 
 ## Working Development Endpoints
 Other endpoints in the works for this week.
@@ -121,23 +121,37 @@ Other endpoints in the works for this week.
 ### JSON Objetct to test with
 
 {
-    "id": "72a1",
-    "description": "The novel represents Twain's first attempt at historical fiction.",
-    "author": "Mark Twain",
-    "cover_image": "test",
-    "title": "The Prince and the Paupers",
+	"id": "91",
+	"description": "The novel represents Twain's first attempt at historical fiction.",
+	"author": "Mark Twain",
+	"cover_image": "test",
+	"title": "The Prince and the Paupers",
 	"pages": [{
-		"number": "5",
-		"image_url": "https://imageurl_page1_image1.png",
-		"languages": [{
-			"language": "en_UK",
-			"text_url": "https://contenturl_en_US_UNIQUE_ID.txt",
-			"audio_url": "https://audiourl.en_US_UNIQUE_ID.mp3"
-		}, {
-			"language": "fr_FR",
-			"text_url": "https://contenturl_fr_FR_UNIQUE_ID.txt",
-			"audio_url": "https://audiourl._fr_FR_UNIQUE_ID.mp3"
-		}]
-
-	}]
+			"number": "1",
+			"image_url": "https://imageurl_page1_image1.png",
+			"languages": {
+				"language": "fr_FR",
+				"text_url": "https://contenturl_fr_FR_UNIQUE_ID.txt",
+				"audio_url": "https://audiourl._fr_FR_UNIQUE_ID.mp3"
+			}
+		},
+		{
+			"number": "2",
+			"image_url": "https://imageurl_page1_image1.png",
+			"languages": {
+				"language": "fr_FR",
+				"text_url": "https://contenturl_fr_FR_UNIQUE_ID.txt",
+				"audio_url": "https://audiourl._fr_FR_UNIQUE_ID.mp3"
+			}
+		},
+		{
+			"number": "3",
+			"image_url": "https://imageurl_page1_image1.png",
+			"languages": {
+				"language": "fr_FR",
+				"text_url": "https://contenturl_fr_FR_UNIQUE_ID.txt",
+				"audio_url": "https://audiourl._fr_FR_UNIQUE_ID.mp3"
+			}
+		}
+	]
 }
