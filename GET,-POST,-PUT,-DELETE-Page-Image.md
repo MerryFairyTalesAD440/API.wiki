@@ -41,9 +41,30 @@ https://merry-fairy-tales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/ima
  * POST is for creating/uploading new image url for the page
  * PUT is for updating the image url for the page
  * DELETE is for the deletion of the page image url.
+
+### cURL commands:
+
+**GET** 
+
+`curl -X GET -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+
+**DELETE** 
+
+`curl -X DELETE -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+
+
+**POST** 
+
+`curl -X POST -d '{"image_url":"https://sample_imageurl.jpg1"}' -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+
+
+**PUT** 
+
+`curl -X PUT -d '{"image_url":"https://sample_imageurl_updated.jpg"}' -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+
  
 ### Pull Request:
-https://github.com/MerryFairyTalesAD440/API/pull/110 (initial Pull request that was connected to azure container storage, but later on changed to remove the container connection because the UI team will do the upload on their end)
+https://github.com/MerryFairyTalesAD440/API/pull/110 (Initial Pull request that was connected to azure container storage, but later on changed to remove the container connection because the UI team will do the upload on their end)
 
 New Pull Request to do the CRUD operations for image url:
 
@@ -51,6 +72,6 @@ https://github.com/MerryFairyTalesAD440/API/pull/111
 
 
 
-Time Spent: 15 hours
+**Time Spent: 15 hours**
 
-Time Estimate: 13 hours
+**Time Estimate: 13 hours**
