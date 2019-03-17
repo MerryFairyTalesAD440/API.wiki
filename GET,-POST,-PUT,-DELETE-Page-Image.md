@@ -36,7 +36,7 @@
 4. Return 200 for the successful deletion of image url.
 	
 ### Working Implementation:
-https://merry-fairy-tales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/imageurl
+https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/imageurl
  * GET will return the image url that was stored in the Azure Storage container blob
  * POST is for creating/uploading new image url for the page
  * PUT is for updating the image url for the page
@@ -46,21 +46,21 @@ https://merry-fairy-tales.azurewebsites.net/v1/books/{bookid}/pages/{pageid}/ima
 
 **GET** 
 
-`curl -X GET -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+`curl -X GET -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/e5a527e2-fbf8-48ad-869f-dffcb2f6403a/pages/1/imageurl'`
 
 **DELETE** 
 
-`curl -X DELETE -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+`curl -X DELETE -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/e5a527e2-fbf8-48ad-869f-dffcb2f6403a/pages/1/imageurl'`
 
 
 **POST** 
 
-`curl -X POST -d '{"image_url":"https://sample_imageurl.jpg1"}' -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+`curl -X POST -d '{"image_url":"https://sample_imageurl.jpg"}' -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/e5a527e2-fbf8-48ad-869f-dffcb2f6403a/pages/1/imageurl'`
 
 
 **PUT** 
 
-`curl -X PUT -d '{"image_url":"https://sample_imageurl_updated.jpg"}' -v -i 'http://merry-fairy-tales.azurewebsites.net/v1/books/f7603c88-278c-4211-bfc8-549644172954/pages/1/imageurl'`
+`curl -X PUT -d '{"image_url":"https://sample_imageurl_updated.jpg"}' -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/e5a527e2-fbf8-48ad-869f-dffcb2f6403a/pages/1/imageurl'`
 
  
 ### Pull Request:
