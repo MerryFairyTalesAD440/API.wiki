@@ -10,41 +10,41 @@ Production url: https://ad440prodfunctiontemplate.azurewebsites.net/v1/books/{bo
 An example JSON that can be passed to Post, Put or Delete:
 ```
 "{
-    'id': 'foobar',
-    'description': 'test',
-    'author': 'Adams',
-    'cover_image': 'blank',
-    'title': 'Test Book',
-    'pages': [
+    "id": "foobar",
+    "description": "test",
+    "author": "Adams",
+    "cover_image": "blank",
+    "title": "Test Book",
+    "pages": [
         {
-            'number': '1',
-            'image_url': 'https://imageurl_page1_image1.png',
-            'languages': [
+            "number": "1",
+            "image_url": "https://imageurl_page1_image1.png",
+            "languages": [
                 {
-                    'language': 'en_US',
-                    'text_url': null,
-                    'audio_url': 'https://audiourl1.mp3'
+                    "language": "en_US",
+                    "text_url": null,
+                    "audio_url": "https://audiourl1.mp3"
                 },
                 {
-                    'language': 'fr_FR',
-                    'text_url': 'helloworld.txt',
-                    'audio_url': 'https://audiourl2.mp3'
+                    "language": "fr_FR",
+                    "text_url": "helloworld.txt",
+                    "audio_url": "https://audiourl2.mp3"
                 }
             ]
         },
         {
-            'number': '2',
-            'image_url': 'https://imageurl_page2_image2.png',
-            'languages': [
+            "number": "2",
+            "image_url": "https://imageurl_page2_image2.png",
+            "languages": [
                 {
-                    'language': 'en_US',
-                    'text_url': 'text.txt',
-                    'audio_url': 'https://audiourl3.mp3'
+                    "language": "en_US",
+                    "text_url": "text.txt",
+                    "audio_url": "https://audiourl3.mp3"
                 },
                 {
-                    'language': 'fr_FR',
-                    'text_url': 'texturl.txt',
-                    'audio_url': 'https://audiourl4.mp3'
+                    "language": "fr_FR",
+                    "text_url": "texturl.txt",
+                    "audio_url": "https://audiourl4.mp3"
                 }
             ]
         }
