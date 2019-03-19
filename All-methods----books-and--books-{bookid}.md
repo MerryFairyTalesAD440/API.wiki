@@ -3,16 +3,16 @@ My focus during this sprint was on adding the GET books/{bookid} function and ge
 THE FUNCTIONS:
 
 Get all the books:
-GET https://ad440-dev-function.azurewebsites.net/v1/books
+#### GET https://ad440-dev-function.azurewebsites.net/v1/books
 
 Add a book (also creates a storage container for the book - the name of the containter is the book's title - all lowercase and spaces replaced with hyphens):
-POST https://ad440-dev-function.azurewebsites.net/v1/books
+#### POST https://ad440-dev-function.azurewebsites.net/v1/books
 
 Get a book by id:
-GET https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}
+#### GET https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}
 
 Update a book (can only update the description, author, and cover image with this function - title shouldn't change because of container):
-PUT https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}
+#### PUT https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}
 
 Delete a book (also deletes the book's storage container):
-DELETE https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}
+#### DELETE https://ad440-dev-function.azurewebsites.net/v1/books/{bookid}
