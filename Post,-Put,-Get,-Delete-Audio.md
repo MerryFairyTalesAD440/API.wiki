@@ -8,7 +8,8 @@ In order to interact with the audio_url value on a specific page of a specific b
 Production url: https://ad440prodfunctiontemplate.azurewebsites.net/v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio
 
 An example JSON that can be passed to Post, Put or Delete:
-`"{
+```
+"{
     'id': 'foobar',
     'description': 'test',
     'author': 'Adams',
@@ -48,4 +49,5 @@ An example JSON that can be passed to Post, Put or Delete:
             ]
         }
     ]
-}"`
+}"
+```
