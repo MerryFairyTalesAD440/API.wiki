@@ -5,7 +5,9 @@ In order to interact with the audio_url value on a specific page of a specific b
 * Using GET will retrieve the audio_url if it exists.
 * Using DELETE will remove the audio_url value if it exists, setting it to null.
 
-Production url: https://ad440prodfunctiontemplate.azurewebsites.net/v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio
+Production url (not yet active as of this edit): https://ad440prodfunctiontemplate.azurewebsites.net/v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio
+
+Development url: https://ad440-dev-function.azurewebsites.net/v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio
 
 An example JSON that can be passed when using POST to set the French audio for page 1, PUT could also be used in place of POST here, if PUT is used the value will be replaced even if it exists:
 ```
