@@ -69,10 +69,5 @@ curl -X GET -d '{
             "text_url": null,
             "audio_url": "testurl.com"
         }
-    },
-    "_rid": "QO9LAPsfmOOFAQAAAAAAAA==",
-    "_self": "dbs/QO9LAA==/colls/QO9LAPsfmOM=/docs/QO9LAPsfmOOFAQAAAAAAAA==/",
-    "_etag": "\"6300dea6-0000-0000-0000-5c91ac340000\"",
-    "_attachments": "attachments/",
-    "_ts": 1553050676
+    }
 }' -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/bfd87bdd-4246-44a5-9dfa-bad8fa27fe3d/pages/1/languages/fr_FR/audio'```
