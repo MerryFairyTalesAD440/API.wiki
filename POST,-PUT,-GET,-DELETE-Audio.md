@@ -1,9 +1,9 @@
-In order to interact with the audio_url value on a specific page of a specific book the user can call the following url: v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio using POST, PUT, GET, or DELETE. The bookId, pageId, and languageCode values should be replaced with the values of the book, page, and language you intend to work with.
+In order to interact with the audio_url value on a specific page of a specific book the user can call the following url: extension on the api v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio using POST, PUT, GET, or DELETE. The bookId, pageId, and languageCode values should be replaced with the values of the book, page, and language you intend to work with.
 
 * Using POST will add a new audio_url if one doesn't already exist, it won't do anything if there's already a value.
 * Using PUT will either add an audio_url if it doesn't exist, or it will replace the existing value if it does.
 * Using GET will retrieve the audio_url if it exists.
-* Using DELETE will remove the audio_url value if it exists.
+* Using DELETE will remove the audio_url value if it exists, setting it to null.
 
 Production url: https://ad440prodfunctiontemplate.azurewebsites.net/v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio
 
