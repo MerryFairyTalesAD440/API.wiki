@@ -1,15 +1,15 @@
-In order to interact with the audio_url value on a specific page of a specific book the user can call the following url: v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio using Post, Put, Get, or Delete. The bookId, pageId, and languageCode values should be replaced with the values of the book, page, and language you intend to work with.
+In order to interact with the audio_url value on a specific page of a specific book the user can call the following url: v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio using POST, PUT, GET, or DELETE. The bookId, pageId, and languageCode values should be replaced with the values of the book, page, and language you intend to work with.
 
-* Using Post will add a new audio_url if one doesn't already exist, it won't do anything if there's already a value.
-* Using Put will either add an audio_url if it doesn't exist, or it will replace the existing value if it does.
-* Using Get will retrieve the audio_url if it exists.
-* Using Delete will remove the audio_url value if it exists.
+* Using POST will add a new audio_url if one doesn't already exist, it won't do anything if there's already a value.
+* Using PUT will either add an audio_url if it doesn't exist, or it will replace the existing value if it does.
+* Using GET will retrieve the audio_url if it exists.
+* Using DELETE will remove the audio_url value if it exists.
 
 Production url: https://ad440prodfunctiontemplate.azurewebsites.net/v1/books/{bookId}/pages/{pageId}/languages/{languageCode}/audio
 
-An example JSON that can be passed to Post, Put or Delete:
+An example JSON that can be passed when using POST to set the French audio for page 1, PUT could also be used in place of POST here, if PUT is used the value will be replaced even if it exists:
 ```
-"{
+"curl -X POST -d '{
     "id": "foobar",
     "description": "test",
     "author": "Adams",
@@ -49,10 +49,10 @@ An example JSON that can be passed to Post, Put or Delete:
             ]
         }
     ]
-}"
+}' -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/foobar/pages/1/languages/fr_FR/audio'"
 ```
 
-An example curl command that can be used to GET the audio_url for a book:
+An example curl command that can be used to GET the audio_url for a book, same command could replace GET with DELETE to remove the audio_url instead of retrieving it:
 
 ```
 curl -X GET -d '{
