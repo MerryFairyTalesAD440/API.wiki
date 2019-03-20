@@ -51,3 +51,28 @@ An example JSON that can be passed to Post, Put or Delete:
     ]
 }"
 ```
+
+An example curl command that can be used to GET the audio_url for a book:
+
+```
+curl -X GET -d '{
+    "id": "bfd87bdd-4246-44a5-9dfa-bad8fa27fe3d",
+    "description": "The acclaimed debut novel tells the outrageously funny, fantastic adventure story of Harry Potter",
+    "author": "JK Rowling",
+    "cover_image": null,
+    "title": "Harry Potter And The Sorcerers Stone",
+    "pages": {
+        "number": "1",
+        "image_url": null,
+        "languages": {
+            "language": "fr_FR",
+            "text_url": null,
+            "audio_url": "testurl.com"
+        }
+    },
+    "_rid": "QO9LAPsfmOOFAQAAAAAAAA==",
+    "_self": "dbs/QO9LAA==/colls/QO9LAPsfmOM=/docs/QO9LAPsfmOOFAQAAAAAAAA==/",
+    "_etag": "\"6300dea6-0000-0000-0000-5c91ac340000\"",
+    "_attachments": "attachments/",
+    "_ts": 1553050676
+}' -v -i 'https://ad440-dev-function.azurewebsites.net/v1/books/bfd87bdd-4246-44a5-9dfa-bad8fa27fe3d/pages/1/languages/fr_FR/audio'```
